@@ -1,35 +1,16 @@
-# Project Pendaftaran Pelatihan Digital Marketing
+# React + Vite
 
-Project ini dibangun menggunakan:
-- Frontend: React.js (Vite) & Tailwind CSS
-- Backend: Node.js (Express) & MongoDB
+This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
-## Struktur Folder
-- `client/` : Berisi kode frontend (React)
-- `server/` : Berisi kode backend (Node.js/Express)
+Currently, two official plugins are available:
 
-## Cara Menjalankan Project
+- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
+- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
 
-### 1. Prasyarat
-Pastikan Anda sudah menginstall:
-- Node.js
-- MongoDB (berjalan di background pada port default 27017, atau gunakan MongoDB Atlas)
+## React Compiler
 
-### 2. Menjalankan Backend Server
-Buka terminal baru, lalu jalankan:
-```bash
-cd server
-npm start
-```
-*(Atau gunakan `node index.js` jika npm start belum disetting. Secara default berjalan di http://localhost:5000)*
+The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
 
-### 3. Menjalankan Frontend Web
-Buka terminal baru lainnya, lalu jalankan:
-```bash
-cd client
-npm run dev
-```
-*(Buka URL yang muncul di terminal, biasanya http://localhost:5173)*
+## Expanding the ESLint configuration
 
-## Catatan Tambahan
-Project ini sudah dilengkapi dengan desain UI modern yang responsif menggunakan Tailwind CSS dengan gradien dan animasi interaktif. Data pendaftaran akan otomatis tersimpan ke dalam database MongoDB.
+If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
